@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+referencias/
+booz-referencias/
+WhatsApp Image*
+preview_*.png
+*.jpeg
+*.jpg
+Thumbs.db
+.DS_Store
