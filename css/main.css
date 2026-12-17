@@ -239,6 +239,24 @@ textarea:focus{outline:0;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(56,1
 .dock .btn{min-height:48px;padding:0 14px}
 .dock .btn svg{width:20px;height:20px}
 
+
+/* precios */
+.prices{display:grid;gap:16px}
+.price-box{display:flex;flex-direction:column}
+.price-box .consult{margin-top:auto;align-self:flex-start}
+.ledger{list-style:none;padding:0;margin:14px 0 22px}
+.ledger li{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid rgba(56,189,248,.1)}
+.ledger li:last-child{border-bottom:0}
+.ledger span{max-width:62%;color:#cbd5e1;font-size:.96rem;line-height:1.4}
+.ledger i{flex:1;min-width:14px;border-bottom:1px dotted rgba(148,163,184,.4);transform:translateY(-4px)}
+.ledger b{font:800 1.5rem var(--head);letter-spacing:-.02em;white-space:nowrap}
+.ledger small{font:500 .78rem var(--body);color:var(--mut);letter-spacing:0;margin-right:2px}
+.why{margin:-8px 0 22px;color:var(--mut);font-size:.88rem}
+.art--cctv svg{width:78%;max-height:100%;fill:rgba(37,99,235,.1);stroke:var(--cyan);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.art--cctv .wire{fill:none;stroke:var(--cyan2);stroke-dasharray:4 5}
+@media (min-width:700px){.prices{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:980px){.prices{grid-template-columns:1fr 1.15fr 1fr}.ledger span{max-width:58%}}
+
 /* ---------- tablet / desktop ---------- */
 @media (min-width:700px){
   :root{--pad:32px}
